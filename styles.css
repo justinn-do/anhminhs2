@@ -1,0 +1,19 @@
+.container{
+    text-align: center;
+   
+    height:100vh;
+    background-color: black;
+    color:white;
+}
+
+.container h1{
+    padding: 10px;
+}
+
+.container span{
+   color: black;
+}
+
+
+
+
